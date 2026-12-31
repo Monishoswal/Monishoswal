@@ -2,10 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=Hi!+I'm+Monish+Oswal+%F0%9F%91%8B" alt="Hey I'm Monish Oswal" />
 </p>
 
-<h3 align="center">
-  <em>CSE student who builds AI tools and real products.</em>
-</h3>
-
 <p align="center">
   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="100%" />
 </p>
