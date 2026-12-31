@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=Hi!+I'm+monishoswal+%F0%9F%91%8B" alt="Hey I'm Monishali" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=Hi!+I'm+monishoswal+%F0%9F%91%8B" alt="Hey I'm Monish Oswal" />
 </p>
 
 <h3 align="center">
@@ -14,13 +14,11 @@
 
 <h2 align="center">📌 About Me</h2>
 
-- 🎓 <em>✏️ A sentence about you and what you do.</em>
-- 🌐 <em>✏️ A sentence about you and what you do.</em>
-- 💻 <em>✏️ A sentence about you and what you do.</em>
-- 🎨 <em>✏️ A sentence about you and what you do.</em>
-- 🧠 <em>✏️ A sentence about you and what you do.</em>
-- 🚀 <em>✏️ A sentence about you and what you do.</em>
-- 🛠️ <em>✏️ A sentence about you and what you do.</em>
+- 🎓 <em>✏️ MITian (Sad Life)</em>
+- 🌐 <em>✏️ Hacker Behind Ur Backs</em>
+- 💻 <em>✏️ Innocent Coder </em>
+- 🧠 <em>✏️ Psycologists </em>
+- 🛠️ <em>✏️ Engineer </em>
 
 ---
 
